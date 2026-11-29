@@ -1,1 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2 Project</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <style>
 
+.navbar{
+  background-color: #009caa;
+  padding: 10px;
+}
+
+.nav-link{
+  color: #ffffff;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.navbar-btn{
+  background-color: #fce2a7;
+  border-radius: 100px;
+  color: #f17240;
+  font-weight:bolder;
+  border: none;
+  text-decoration: none;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.btn{
+  background-color: #fce2a7;
+  border-radius: 100px;
+  color: #f17240;
+  font-weight:bolder;
+  border: none;
+  padding: 2%;
+  padding-left: 5%;
+  padding-right: 5%;
+  text-decoration: none;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.btn2{
+  background-color: #009caa;
+  border-radius: 100px;
+  color: #fffdf0;
+  font-weight:bolder;
+  border: none;
+  padding: 10px;
+  padding-left: 10%;
+  padding-right: 10%;
+  text-decoration: none;  
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.btn3{
+  background-color: #f17240;
+  border-radius: 100px;
+  color: #fffdf0;
+  font-weight:bolder;
+  border: none;
+  padding: 10px;
+  padding-left: 10%;
+  padding-right: 10%;
+  text-decoration: none;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body{
+  background-color: #fefbdc;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.section{
+  background-color: #fefbdc;
+  padding: 20px;
+  margin-top: 10px;
+}
+
+.section-white{
+  background-color: #fffdf0;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-top: 10px;
+}
+
+h1{
+  background-color: #fce2a7;
+  color: #f17240;
+  font-size: 40px;
+  padding: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h2{
+  color: #08696d;
+  font-size: 32px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h3{
+  background-color: #dceed4;
+  color: #009caa;
+  font-size: 40px;
+  padding: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h4{
+  color: #f17240;
+  font-size: 30px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+p{
+  color: #0c505a;
+  font-size: larger;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.p-white{
+  color: #fff;
+}
+
+footer{
+    background-color: #009caa;
+    color: #fbf6fe;
+    padding: 50px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#text-mode{
+    color: #6c757d;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#hero-section-img{
+  display:block;
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+    
+.hero-bg-white{
+  background-color: #fffdf0;
+  padding: 7%;
+}
+
+.box-warm {
+  background-color: #fce2a7;
+  box-shadow: 8px 8px #f17240;
+  padding: 20px;
+  height: 100%;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.box-cool {
+  background-color: #dceed4;
+  box-shadow: 8px 8px #009caa;
+  padding: 20px;
+  height: 100%;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.campus-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.courses-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.header-warm {
+  background-color: #08696d;
+  color: white;
+  font-size: 25px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.header-cool {
+  background-color: #cf6035;
+  color: white;
+  font-size: 25px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.program-header-2 {
+  color: #0c505a;
+  font-size: 25px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.section-box {
+  padding: 5%;
+}
+
+.location-links{
+  color: #0c505a;
+  text-decoration: underline;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+    </style>
+</head>
+<body>
+
+  <!-- NAVBAR-->
+<nav class="navbar navbar-expand-sm sticky-top" id="navbar-bg">
+  <div class="container-fluid p-2">
+    <a class="navbar-brand" href="#"><img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/ef78a8f2-4613-429f-afdb-2f11cf3d7ba4/favicon.ico" alt="" class="rounded-circle logo" style="height: 70px; width: 70px;"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="page2.html">Courses</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="page3.html">Enroll Now</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="page4.html">Contact Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="page5.html">About Us</a>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <a href="https://obmontessori.orangeapps.ph/landing/obmontessori/" class="btn navbar-btn p-3 px-4" target="_blank">My Portal</a>
+      </form>
+    </div>
+  </div>
+</nav>
+  <!-- NAVBAR -->
+
+  <section>
+      <img src="https://video.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/ad59fc82-6675-426d-a5bc-631090f2c732/thumbnail" id="hero-section-img" >
+    </section>
+
+  <section class="section hero-bg-white">
+      <div class="container-fluid">
+        <h1 class="text-center">O. B. Montessori Center</h1>
+        <h2 class="text-center mt-3">A Diamond Legacy of Learning</h2>
+
+        <p class="text-center mt-4">
+        <span style="color:#009caa">Greetings from the Operation Brotherhood Montessori Center in the Philippines!
+        </span> 
+
+        <br><br>
+        OBMC is a forward-thinking, co-educational institution providing education from Pre-K through Grade 12.
+        <br><br>
+        Marking 60 years of service, OBMC is an enriching option compared to international schools in the Philippines.
+        <br><br>
+        We take inspiration from Dr. Maria Montessori's comprehensive educational method, welcoming innovation and preparing each child for life.
+        <br><br>
+        We aim to turn our students into self-motivated individuals who are ready to thrive, lead, and influence our changing world.
+        <br><br>
+        Discover our programs  and experience the lively community that makes OBMC a distinctive environment for a child's growth and development!
+      </p>
+      </div>
+  </section>
+
+
+<section class="section">
+  <div class="container-fluid">
+    
+    <div class="section-box">
+            <h3 class="text-center">Courses</h3>
+        <div class="px-4">
+          <p class="mt-4 text-center">We have a total of 5 courses—from CASA to Senior High—offering resources and classrooms tailored to students' learning, teamwork, and creativity.</p>
+        </div>
+
+    <div class="box-warm">
+      <div class="row">
+        <div class="col-md-6">
+          <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/8048edd1-98cc-42df-b46b-905a84cd33dc/CASA+PROGRAM+5+-+18+copy.jpg?format=2500w" alt="Casa picture" class="courses-img">
+        </div>
+
+        <div class="col-md-6 text-center">
+          <h2 class="mt-4">Casa</h2>
+          <h2 class="program-header-2 p-3 mb-3">Ages 3-5 • Pre-K to Kindergarten</h2>
+          <a href="page2.html" class="btn2">See More</a>
+        </div>
+      </div>
+    </div>
+<br>
+    <div class="box-cool">
+      <div class="row">
+        <div class="col-md-6 text-center mb-4">
+          <h2 class="mt-4">Primary Grade School</h2>
+          <h2 class="program-header-2 p-3 mb-3">Ages 6-8 • Grades 1-3</h2>
+          <a href="page2.html" class="btn3">See More</a>
+        </div>
+        
+        <div class="col-md-6">
+          <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/657faeff-12bc-4b51-8191-a96f7179912d/PRIMARY+PROGRAM+4+-+RAF07977.JPG?format=2500w" alt="primary picture" class="courses-img">
+        </div>
+
+      </div>
+    </div>
+
+<br>
+    <div class="box-warm">
+      <div class="row">
+        <div class="col-md-6">
+          <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/308f6785-a4ae-4970-a7ef-8a3236344bff/JAR_2646a.jpg?format=1500w" alt="Intermediate picture" class="courses-img">
+        </div>
+
+        <div class="col-md-6 text-center">
+          <h2 class="mt-4">Intermediate Grade School</h2>
+          <h2 class="program-header-2 p-3 mb-3">Ages 9-12 • Grades 4-6</h2>
+          <a href="page2.html" class="btn2">See More</a>
+        </div>
+      </div>
+    </div>
+<br>
+    <div class="box-cool">
+      <div class="row">
+        <div class="col-md-6 text-center mb-4">
+          <h2 class="mt-4">Junior High School </h2>
+          <h2 class="program-header-2 p-3 mb-3">Ages 13-16 • Grades 7-10</h2>
+          <a href="page2.html" class="btn3">See More</a>
+        </div>
+        
+        <div class="col-md-6">
+          <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/4069ea7e-83d6-4367-8825-71aa1ad6b88d/JUNIOR+HIGH+SCHOOL+PROGRAM+-+HERO+IMAGE+-+JAR_3329a.jpg?format=2500w" alt="JHS picture" class="courses-img">
+        </div>
+
+      </div>
+    </div>
+
+<br>
+    <div class="box-warm">
+      <div class="row">
+        <div class="col-md-6">
+          <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/dd77fda9-d2bd-47aa-9576-830b020639f2/JAR_4005a+%281%29.jpg?format=2500w" alt="SHS picture" class="courses-img">
+        </div>
+
+        <div class="col-md-6 text-center">
+          <h2 class="mt-4">Senior High School</h2>
+          <h2 class="program-header-2 p-3 mb-3">Ages 17-18 • Grades 11-12</h2>
+          <a href="page2.html" class="btn2">See More</a>
+        </div>
+      </div>
+    </div>
+
+</div><div class="d-flex justify-content-center">
+    <a href="page2.html" class="btn">Learn More →</a>
+</div>
+
+    </div>
+</section>
+
+
+
+  <section class="section section-white">
+    <div class="container-fluid mt-4">
+    <div class="section-box">
+    <div class="row justify-content-center mb-5">
+        <h3 class="text-center">Campuses</h3>
+  <p class="text-center mt-4 mb-5">
+Our campuses provide accessible and quality Montessori education in a supportive environment that encourages learning, creativity, and personal growth.
+<br><br>
+Explore our campuses and discover the facilities, opportunities, and experiences OBMC offers students and their families!</p>
+
+
+  <div class="col-md-4 mb-4">
+    <div class="box-warm">
+    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/51bf9a1b-c4fc-42b1-abe6-945af52780da/OBMC+MONTESSORI+AN+1+-+AY+2026+FA.jpg?format=2500w" alt="Angeles campus" class="campus-img">
+    
+    <div class="mt-2">
+    <h1 class="header-warm">Angeles</h1>
+    <h2 class="program-header-2">Angeles City, Pampanga</h2>
+    <p>Located in the colorful province of Pampanga, our Angeles campus provides an encouraging Montessori environment for students to flourish and develop.
+    </p>
+    </div>
+
+
+    <a href="https://obmontessori.edu.ph/angeles60th" class="btn2" target="_blank">Explore Campus</a>
+
+  </div>
+  </div>
+
+  <div class="col-md-4 mb-4">
+    <div class="box-cool">
+    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/9804865a-f6de-47d0-b463-c569491b9621/OBMC+MONTESSORI+FV+1+-+AY+2026+FA.jpg?format=2500w" alt="Fairview campus" class="campus-img">
+
+    <div class="mt-2">
+    <h1 class="header-cool">Fairview</h1>
+    <h2 class="program-header-2">Fairview, Quezon City</h2>
+    <p>In the heart of Fairview, the Quezon City campus provides high-quality Montessori education, promoting learning and growth within its community.</p>
+    </div>
+
+    <a href="https://obmontessori.edu.ph/fairview60th" class="btn3" target="_blank">Explore Campus</a>
+
+  </div>
+  </div>
+
+  <div class="col-md-4 mb-4">
+    <div class="box-warm">
+    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/39cb6303-1179-4e51-ab0d-709f6ca658eb/DSC06616.jpg?format=500w" alt="Greenhills campus" class="campus-img">
+    
+    <div class="mt-2">
+    <h1 class="header-warm">Greenhills</h1>
+    <h2 class="program-header-2">Greenhills, San Juan City</h2>
+    <p>The Greenhills campus in San Juan City supports students' imaginations by providing a creative and vibrant environment and inspiring students' love of learning and service to the community.
+    </p>
+    </div>
+
+    <a href="https://obmontessori.edu.ph/greenhills60th" class="btn2" target="_blank">Explore Campus</a>
+
+  </div>
+  </div>
+
+  <div class="col-md-4 mb-4">
+    <div class="box-cool">
+    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/2f3caec0-db5a-401f-9a68-a269b46e4e39/DSC07068.jpg?format=750w" alt="Las pinas campus" class="campus-img">
+    
+    <div class="mt-2">
+    <h1 class="header-cool">Las Piñas</h1>
+    <h2 class="program-header-2">B.F. Homes, Las Piñas City</h2>
+    <p>The Las Piñas campus celebrates the city's rich cultural heritage, known for its iconic Sarao jeepneys and historic 19th-century Bamboo Organ. Its welcoming environment encourages students to learn, grow, and develop their potential.
+    </p>
+    </div>
+    
+    <a href="https://obmontessori.edu.ph/laspinas60th" class="btn3" target="_blank">Explore Campus</a>
+
+  </div>
+  </div>
+
+  <div class="col-md-4 mb-4">
+    <div class="box-warm">
+    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/97d122d3-7288-49cb-bcdd-3c210e3366f8/OBMC%2BMONTESSORI%2BSA%2B1%2B-%2BAY%2B2026%2BFA.jpg?format=1000w&" alt="Sta ana campus" class="campus-img">
+    
+    <div class="mt-2">
+    <h1 class="header-warm">Sta. Ana</h1>
+    <h2 class="program-header-2">Sta. Ana, Manila City</h2>
+    <p>Located in Manila's historic heritage district, the Sta. Ana campus is recognized for its excellent academic programs, active community engagement, and appreciation for cultural traditions and heritage.</p>
+    </div>
+
+    <a href="https://obmontessori.edu.ph/staana60th" class="btn2" target="_blank">Explore Campus</a>
+
+  </div>
+  </div>
+  
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section class="section">
+  <div class="container-fluid section-box text-center">
+    <div class="box-cool">
+
+      <h2 class="mt-3">Join us on your child's Montessori Journey!</h2>
+
+      <p class="mt-4 mb-4">Discover a world of learning, creativity, and independence. Become part of the OBMC community today!</p>
+
+      <a href="page3.html" class="btn2">Enroll Now →</a>
+
+    </div>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+<section class="section">
+<div class="container-fluid p-2">
+  <div class="row">
+    <div class="col-sm-6">
+      <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/a23158c8-e745-46c5-9df6-a590c69c9c58/OBMC+-+60TH+LOGO+-+DIAMOND+SLOGAN+-+APPROVED+-+2026+FA_OBMC+-+COLOR+VERTICAL.png?format=500w" style="width:30%;">
+    </div>
+    <div class="col-sm-3">
+      <h2>Location</h2>
+    <p class="location-links">
+      <a href="https://obmontessori.edu.ph/angeles60th" target="_blank" class="location-links">Angeles City, Pampanga</a><br>
+      <a href="https://obmontessori.edu.ph/fairview60th" target="_blank" class="location-links">Fairview, Quezon City</a><br>
+      <a href="https://obmontessori.edu.ph/greenhills60th" target="_blank" class="location-links" >Greenhills, San Juan City</a><br>
+      <a href="https://obmontessori.edu.ph/laspinas60th" target="_blank" class="location-links" >B.F. Homes, Las Piñas City</a><br>
+      <a href="https://obmontessori.edu.ph/staana60th" target="_blank" class="location-links" >Sta. Ana, Manila City</a>
+    </p>
+
+    </div>
+    <div class="col-sm-3">
+      <h2>Contact</h2>
+      <p>+63 2 8722 9720 to 26 <br> info@obmontessori.edu.ph</p>
+      
+      <a href="https://www.facebook.com/obmcofficial/" class="btn rounded-circle p-3">
+      <img src="https://cdn-icons-png.flaticon.com/512/59/59439.png" class="icon-img" style="display: block;width: 20px; height: 20px;">
+      </a>
+
+      <a href="https://www.youtube.com/channel/UCqfx_-uvSz9wJvyQj6KvGFQ" class="btn rounded-circle p-3">
+      <img src="https://cdn-icons-png.flaticon.com/512/152/152810.png" class="icon-img" style="display: block;width: 20px; height: 20px;">
+      </a>
+
+      <a href="https://www.instagram.com/obmontessoriofficial?igsh=MXM5YWI5bzAzcHE3aw==" class="btn rounded-circle p-3">
+      <img src="https://cdn-icons-png.flaticon.com/512/1384/1384031.png" class="icon-img" style="display: block;width: 20px; height: 20px;">
+      </a>
+      </div>
+  </div>
+</div>
+</section>
+
+<footer>
+  <div class="row justify-content-center">
+    <p class="p-white">NPC Seal of Registration. | Privacy Policy © 2026 O.B. Montessori Center. All Rights Reserved</p>
+    <br>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
