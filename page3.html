@@ -208,6 +208,20 @@ footer{
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
+#logo{
+  width: 150px;
+  height: 150px
+}
+
+.container-form{
+  width: 60%;
+}
+
+label, .form-control, .form-select, .form-check-label{
+  color: #0c505a;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+        
 
 </style>
 <body>
@@ -241,34 +255,32 @@ footer{
     </div>
   </div>
 </nav>
-<div class="d-flex align-items-center  justify-content-center gap-3 mt-4">
-    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/ef78a8f2-4613-429f-afdb-2f11cf3d7ba4/favicon.ico" alt="obmc logo" id="logo">
-        <h1>Student Enrollment Form</h1>
-</div>
-<h2>Fill out the form below to enroll.</h2>
 
-<div class="container1">
-    <p>Student Information</p>
+    
+<div class="section section-white">
+<div class="container-fluid">
+  <div class="container container-form">
+    <h2 class="mt-4">Student Information</h2>
     <form>
         <div class="row mb-3">
             <div class="col">
-                <label for="fname">First Name:</label>
-                <input type="text" class="form-control" id="fname" name="fname">
+                <label for="student_fname">First Name:</label>
+                <input type="text" class="form-control" id="student_fname" name="student_fname">
             </div>
             <div class="col">
-                <label for="lname">Last Name:</label>
-                <input type="text" class="form-control" id="lname" name="lname">
+                <label for="student_lname">Last Name:</label>
+                <input type="text" class="form-control" id="student_lname" name="student_lname">
             </div>
         </div>
 
         <div class="row mb-3">
             <div class="col">
-                <label for="bday">Birth Date:</label>
-                <input type="date" class="form-control" id="bday" name="bday">
+                <label for="student_bday">Birth Date:</label>
+                <input type="date" class="form-control" id="student_bday" name="student_bday">
             </div>
             <div class="col">
-                <label for="gender">Gender:</label>
-                <select class="form-select" id="gender" name="gender">
+                <label for="student_gender">Gender:</label>
+                <select class="form-select" id="student_gender" name="student_gender">
                     <option selected disabled>Select...</option>
                     <option>Female</option>
                     <option>Male</option>
@@ -276,7 +288,7 @@ footer{
             </div>
             <div class="col">
                 <label for="level">Incoming Grade Level:</label>
-                <select class="form-select" id="grade" name="grade">
+                <select class="form-select" id="student_grade" name="student_grade">
                     <option selected disabled>Select...</option>
                     <option>CASA</option>
                     <option>Junior Casa</option>
@@ -297,99 +309,97 @@ footer{
                 </select>
             </div>
         </div>
-        <p>Parent Information</p>
+        <h2 class="mt-4">Parent Information</h2>
         <label style="font-weight: bold;">Mother's Information:</label>
     <form>
         <div class="row mb-3">
             <div class="col">
-                <label for="fname">First Name:</label>
-                <input type="text" class="form-control" id="fname" name="fname">
+                <label for="mother_fname">First Name:</label>
+                <input type="text" class="form-control" id="mother_fname" name="mother_fname">
             </div>
             <div class="col">
-                <label for="lname">Last Name:</label>
-                <input type="text" class="form-control" id="lname" name="lname">
+                <label for="mother_lname">Last Name:</label>
+                <input type="text" class="form-control" id="mother_lname" name="mother_lname">
             </div>
         </div>
 
         <div class="row mb-3">
             <div class="col">
-                <label for="bday">Birth Date:</label>
-                <input type="date" class="form-control" id="bday" name="bday">
+                <label for="mother_bday">Birth Date:</label>
+                <input type="date" class="form-control" id="mother_bday" name="mother_bday">
             </div>
             <div class="col">
-                <label for="occupation">Occupation:</label>
-                <input type="text" class="form-control" id="occupation" name="occupation">
+                <label for="mother_occupation">Occupation:</label>
+                <input type="text" class="form-control" id="mother_occupation" name="mother_occupation">
                 </select>
             </div>
             <div class="col">
-                <label for="citizenship">Citizenship:</label>
-                <input type="text" class="form-control" id="citizenship" name="citizenship">
+                <label for="mother_citizenship">Citizenship:</label>
+                <input type="text" class="form-control" id="mother_citizenship" name="mother_citizenship">
                 </select>
             </div>
         </div>
             <div class="row mb-3">
             <div class="col">
-                <label for="fname">Phone Number:</label>
-                <input type="text" class="form-control" id="fname" name="fname">
+                <label for="mother_fname">Phone Number:</label>
+                <input type="text" class="form-control" id="mother_fname" name="mother_fname">
             </div>
             <div class="col">
-                <label for="lname">Home Address:</label>
-                <input type="text" class="form-control" id="lname" name="lname">
+                <label for="mother_address">Home Address:</label>
+                <input type="text" class="form-control" id="mother_address" name="mother_address">
             </div>
         </div>
         <label style="font-weight: bold;">Fathers's Information:</label>
     <form>
         <div class="row mb-3">
             <div class="col">
-                <label for="fname">First Name:</label>
-                <input type="text" class="form-control" id="fname" name="fname">
+                <label for="father_fname">First Name:</label>
+                <input type="text" class="form-control" id="father_fname" name="father_fname">
             </div>
             <div class="col">
-                <label for="lname">Last Name:</label>
-                <input type="text" class="form-control" id="lname" name="lname">
+                <label for="father_lname">Last Name:</label>
+                <input type="text" class="form-control" id="father_lname" name="father_lname">
             </div>
         </div>
 
         <div class="row mb-3">
             <div class="col">
-                <label for="bday">Birth Date:</label>
-                <input type="date" class="form-control" id="bday" name="bday">
+                <label for="father_bday">Birth Date:</label>
+                <input type="date" class="form-control" id="father_bday" name="father_bday">
             </div>
             <div class="col">
-                <label for="occupation">Occupation:</label>
-                <input type="text" class="form-control" id="occupation" name="occupation">
+                <label for="father_occupation">Occupation:</label>
+                <input type="text" class="form-control" id="father_occupation" name="father_occupation">
                 </select>
             </div>
             <div class="col">
-                <label for="citizenship">Citizenship:</label>
-                <input type="text" class="form-control" id="citizenship" name="citizenship">
+                <label for="father_citizenship">Citizenship:</label>
+                <input type="text" class="form-control" id="father_citizenship" name="father_citizenship">
                 </select>
             </div>
         </div>
             <div class="row mb-3">
             <div class="col">
-                <label for="fname">Phone Number:</label>
-                <input type="text" class="form-control" id="fname" name="fname">
+                <label for="father_fname">Phone Number:</label>
+                <input type="text" class="form-control" id="father_fname" name="father_fname">
             </div>
             <div class="col">
-                <label for="lname">Home Address:</label>
-                <input type="text" class="form-control" id="lname" name="lname">
+                <label for="father_lname">Home Address:</label>
+                <input type="text" class="form-control" id="father_lname" name="father_lname">
             </div>
         </div>
         <p>Student Contact Details</p>
         <div class="mb-3 mt-3">
-            <label for="email">Email:</label>
-            <input type="email" class="form-control" id="gmail" name="gmail">
+            <label for="student_email">Email:</label>
+            <input type="email" class="form-control" id="student_email" name="student_email">
         </div>
         <div class="mb-3 mt-3">
-            <label for="contact">Contact Number:</label>
-            <input type="text" class="form-control" id="contact" name="contact">
+            <label for="student_contact">Contact Number:</label>
+            <input type="text" class="form-control" id="student_contact" name="student_contact">
         </div>
 
-
-
         <h2>Mode of Learning</h2>
-        <p id="text-mode" class="text-muted">Select both if you prefer both online and onsite classes.</p>
+
             <div class="form-check">
                 <input type="radio" class="form-check-input" id="radio1" name="optradio" value="Online">
                 <label class="form-check-label" for="radio1">Online</label>
@@ -399,17 +409,31 @@ footer{
                 <input type="radio" class="form-check-input" id="radio2" name="optradio" value="Onsite">
                 <label class="form-check-label" for="radio2">Onsite</label>
             </div>
+
+        <h2 class="mt-3">Preferred Campus</h2>
+            <select class="form-select" id="campus-select" name="campus-select">
+                <option selected disabled>Select...</option>
+                <option>Angeles</option>
+                <option>Fairview</option>
+                <option>Greenhills</option>
+                <option>Las Piñas</option>
+                <option>Sta. Ana</option>
+
+            </select>
         
-        
-        <div class="form-check">
+        <div class="form-check mt-4">
             <input type="checkbox" class="form-check-input" id="confirm" name="confirm" value="checked">
             <label class="form-check-label" for="confirm">I confirm that the information provided is true and complete.</label>
         </div>
         <br>
-        <button type="submit" class="btn2">Submit Enrollment</button>
 
-    </form>
-</div>
+      <div class="text-center">
+        <button type="submit" class="btn2">Submit Enrollment</button>
+      </div>
+
+
+        
+<!--FOOTER-->
 
 <section class="section">
 <div class="container-fluid p-2">
